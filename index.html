@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stephanie Onyinyechukwu Okala | Web Developer</title>
-  <meta name="description" content="Stephanie Onyinyechukwu Okala is a web developer in Nigeria building practical, user-friendly web applications with PHP, Laravel, MySQL and JavaScript.">
+  <meta name="description" content="Stephanie Onyinyechukwu Okala is a web developer in Nigeria building practical, user-friendly web applications with PHP, Laravel, Node.js, Express.js, MySQL and JavaScript.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -228,7 +229,7 @@ ul, ol, dl { margin: 0; padding: 0; list-style: none; }
       <h2 id="about-title">A little about me</h2>
       <div class="about-body">
         <p>I enjoy building web applications, working through technical problems, and learning by making real projects. I studied Computer Science at Nnamdi Azikiwe University, Awka, and most of my projects so far have been built with PHP, MySQL, and Laravel.</p>
-        <p>I’m now expanding my JavaScript knowledge and learning Node.js, so I can build more of each product with confidence, from the interface to the server behind it.</p>
+        <p>I also work with JavaScript and Node.js to build full-stack applications, handling both the user-facing interface and the server-side functionality behind it.</p>
         <p>I’m also an entrepreneur, which keeps me focused on what a product is for and who will use it.</p>
       </div>
     </section>
@@ -236,11 +237,10 @@ ul, ol, dl { margin: 0; padding: 0; list-style: none; }
     <section class="section container" id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">Skills and technologies</h2>
       <dl class="skills">
-        <div><dt>Backend</dt><dd>PHP, Laravel</dd></div>
+        <div><dt>Backend</dt><dd>PHP, Laravel, Node.js, Express.js</dd></div>
         <div><dt>Frontend</dt><dd>HTML5, CSS3, JavaScript</dd></div>
         <div><dt>Database</dt><dd>MySQL</dd></div>
         <div><dt>Tools</dt><dd>Git, GitHub, VS Code</dd></div>
-        <div><dt>Currently learning</dt><dd>Node.js</dd></div>
       </dl>
     </section>
 
@@ -304,6 +304,31 @@ const PHOTO_ALT = "Portrait of Stephanie Okala"; // describe your real photo
    layout:  "featured" (full width), "wide", "narrow", or "third".
    ========================================================== */
 const PROJECTS = [
+
+{
+    title: "RecipeNest: Recipe Sharing & Discovery Platform",
+    category: "Full-Stack Web Application",
+    layout: "featured",
+    description: "A full-stack recipe-sharing platform that brings food lovers together to discover recipes, share their own creations, save favourites, and interact with a community through food-related content.",
+    problem: "Finding, organising and sharing recipes can be scattered across different platforms, making it difficult to keep track of favourite meals and engage with other food lovers in one place.",
+    features: [
+      "User registration and authentication",
+      "Recipe creation, uploads and discovery",
+      "Interactive comments, replies and likes",
+      "Recipe bookmarking and favourites management",
+      "User profiles and profile customisation",
+      "Notifications for user interactions",
+      "Food-related video uploads and reels",
+      "Social features for connecting and engaging with other users",
+      "Responsive interface for seamless browsing across devices"
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MySQL"],
+    image: "assets/recipe nest project.png",
+    liveUrl: "https://recipenest-hau7.onrender.com",
+    githubUrl: "",
+    status: ""
+},
+
   {
     title: "Unique: Salon Appointment System",
     category: "Booking platform",
@@ -312,14 +337,17 @@ const PROJECTS = [
     problem: "Salon services, prices and bookings are hard to manage when they live in messages and notebooks.",
     features: [
       "Service listings with detailed descriptions and pricing",
-"Online appointment booking and scheduling",
-"Appointment management for salon administrators",
-"Service categorization for different beauty treatments",
-"Responsive, branded interface for seamless browsing",
-"Customer-friendly booking experience"
+      "Online appointment booking and scheduling",
+      "Appointment management for salon administrators",
+      "Service categorization for different beauty treatments",
+      "Responsive, branded interface for seamless browsing",
+      "Customer-friendly booking experience"
     ],
     technologies: ["HTML", "CSS", "JavaScript"],
-    image: "assets/a unique project.png", liveUrl: "https://unique-center-for-all.onrender.com", githubUrl: "https://github.com/StephanieOkala/unique-center.git", status: ""
+    image: "assets/a unique project.png",
+    liveUrl: "https://unique-center-for-all.onrender.com",
+    githubUrl: "https://github.com/StephanieOkala/unique-center.git",
+    status: ""
   },
 
  {
@@ -357,7 +385,10 @@ const PROJECTS = [
       "Student view of allocation status"
     ],
     technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
-    image: "assets/sync4.png", liveUrl: "", githubUrl: "https://github.com/StephanieOkala/SupervisorSync.git", status: "Academic project"
+    image: "assets/sync4.png",
+    liveUrl: "",
+    githubUrl: "https://github.com/StephanieOkala/SupervisorSync.git",
+    status: "Academic project"
   },
   {
     title: "Empress Gadgets",
@@ -373,7 +404,10 @@ const PROJECTS = [
       "Order and invoice functionality"
     ],
     technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
-    image: "assets/gadget1.png", liveUrl: "", githubUrl: "https://github.com/StephanieOkala/empress-gadgets.git", status: ""
+    image: "assets/gadget1.png",
+    liveUrl: "",
+    githubUrl: "https://github.com/StephanieOkala/empress-gadgets.git",
+    status: ""
   },
   {
     title: "Kingslay Wears",
@@ -381,9 +415,17 @@ const PROJECTS = [
     layout: "third",
     description: "A clothing catalogue for a fashion business, showing wholesale and retail products and making it easier for customers to explore items and enquire about purchases.",
     problem: "Customers need to see what is available and ask about it quickly.",
-    features: ["Clothing catalogue and categories", "Wholesale and retail presentation", "Nationwide delivery information", "WhatsApp enquiry workflow, where implemented"],
+    features: [
+      "Clothing catalogue and categories",
+      "Wholesale and retail presentation",
+      "Nationwide delivery information",
+      "WhatsApp enquiry workflow, where implemented"
+    ],
     technologies: ["HTML", "CSS", "JavaScript"],
-    image: "assets/king2.png", liveUrl: "https://stephanieokala.github.io/KingSlay-wears/", githubUrl: "", status: "Brand Project"
+    image: "assets/king2.png",
+    liveUrl: "https://stephanieokala.github.io/KingSlay-wears/",
+    githubUrl: "",
+    status: "Brand Project"
   },
   {
     title: "Hospital Appointment System",
@@ -391,9 +433,17 @@ const PROJECTS = [
     layout: "third",
     description: "A web-based appointment application that organises booking and patient-facing scheduling workflows.",
     problem: "Booking appointments is easier when available slots are clear.",
-    features: ["Appointment scheduling interface", "Slot availability", "Organised booking workflow", "User-friendly interface"],
+    features: [
+      "Appointment scheduling interface",
+      "Slot availability",
+      "Organised booking workflow",
+      "User-friendly interface"
+    ],
     technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
-    image: "assets/med2.png", liveUrl: "", githubUrl: "https://github.com/StephanieOkala/Hospital-Appointment-System.git", status: "Health care project"
+    image: "assets/med2.png",
+    liveUrl: "",
+    githubUrl: "https://github.com/StephanieOkala/Hospital-Appointment-System.git",
+    status: "Health care project"
   },
   {
     title: "Assignment Tracker",
@@ -401,9 +451,17 @@ const PROJECTS = [
     layout: "third",
     description: "A web application that helps users organise and keep track of assignments and their associated information.",
     problem: "Academic deadlines are easy to lose track of.",
-    features: ["Assignment management", "Structured task information", "User-related assignment records", "Clear tracking interface"],
+    features: [
+      "Assignment management",
+      "Structured task information",
+      "User-related assignment records",
+      "Clear tracking interface"
+    ],
     technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
-    image: "assets/111.png", liveUrl: "", githubUrl: "https://github.com/StephanieOkala/Assignment-Tracker.git", status: ""
+    image: "assets/111.png",
+    liveUrl: "",
+    githubUrl: "https://github.com/StephanieOkala/Assignment-Tracker.git",
+    status: ""
   }
 ];
 
